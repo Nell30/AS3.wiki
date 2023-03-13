@@ -23,6 +23,4 @@ Make your changes and commit them with descriptive commit messages
 Push your changes to your forked repository
 Open a pull request with a clear description of your changes
 License
-This project is licensed under the MIT License. You can find the full license text in the [LICENSE](https://chat.openai.com/chat/LICENSE) file.
-
-Feel free to customize this template to fit the needs of your project. Good luck with your portfolio website!
+This project is licensed under the Apache License.
