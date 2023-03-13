@@ -4,3 +4,5 @@ Welcome to my AS3 project! This project is a personal portfolio website that sho
 
 This project is a personal portfolio website that showcases my work and skills. You can view the live site at https://nell30.github.io/PortfolioAS1/.
 
+here is a article about github wiki
+https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis
